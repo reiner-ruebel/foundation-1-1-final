@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+**/.env*
+**/*.secrets.json*
+**/*.private-state.json*
+**/*.pfx
+**/*.p12
+**/*.bak
+/out/

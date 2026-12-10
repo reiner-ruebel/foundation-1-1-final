@@ -1,0 +1,66 @@
+import type { FoundationTheme } from "./foundationThemeTypes";
+import type { FoundationThemeTokens } from "./foundationThemeTypes";
+
+export type ResolvedFoundationTheme = {
+  tokens: Required<FoundationThemeTokens>;
+};
+
+export const foundationThemeDefaults: ResolvedFoundationTheme = {
+  tokens: {
+    colorBackground: "#f5f6f8",
+    colorSurface: "#ffffff",
+    colorSurfaceMuted: "#f8fafc",
+    colorSurfaceStrong: "#111827",
+    colorBorder: "#e2e8f0",
+    colorBorderStrong: "#cbd5e1",
+    colorText: "#0f172a",
+    colorTextMuted: "#475569",
+    colorTextSubtle: "#64748b",
+    colorPrimary: "#2563eb",
+    colorPrimaryHover: "#1d4ed8",
+    colorPrimarySoft: "#eff6ff",
+    colorOnPrimary: "#ffffff",
+    colorControlBorder: "#cbd5e1",
+    colorFocusBorder: "#64748b",
+    colorFocusRing: "rgb(71 85 105 / 0.65)",
+    colorScrollbarThumb: "#cbd5e1",
+    colorScrollbarThumbHover: "#94a3b8",
+    colorScrollbarTrack: "transparent",
+    colorSidebarBackground: "#ffffff",
+    colorSidebarActiveBackground: "#eff6ff",
+    colorTopbarBackground: "#ffffff",
+    colorOverlay: "rgb(15 23 42 / 0.5)",
+    colorCodeBackground: "#0f172a",
+    colorCodeText: "#f8fafc",
+    colorSuccess: "#059669",
+    colorSuccessSoft: "#ecfdf5",
+    colorSuccessText: "#064e3b",
+    colorSuccessBorder: "#a7f3d0",
+    colorWarning: "#d97706",
+    colorWarningSoft: "#fffbeb",
+    colorWarningText: "#78350f",
+    colorWarningBorder: "#fde68a",
+    colorError: "#dc2626",
+    colorErrorSoft: "#fef2f2",
+    colorErrorText: "#7f1d1d",
+    colorErrorBorder: "#fecaca",
+    colorInfo: "#0284c7",
+    colorInfoSoft: "#f0f9ff",
+    colorInfoText: "#082f49",
+    colorInfoBorder: "#bae6fd",
+    colorNeutral: "#64748b",
+    colorNeutralSoft: "#f1f5f9",
+    colorNeutralText: "#334155",
+    colorNeutralBorder: "#e2e8f0",
+    radiusControl: "0.5rem",
+    radiusCard: "0.5rem",
+    radiusPanel: "0.5rem",
+    shadowCard: "0 1px 2px 0 rgb(15 23 42 / 0.05)",
+    pagePadding: "1.5rem",
+    cardPadding: "1.25rem",
+    toolbarGap: "0.5rem",
+    tableCellPaddingX: "1rem",
+    tableCellPaddingY: "0.75rem",
+    scrollbarSize: "0.375rem"
+  }
+};

@@ -1,0 +1,3 @@
+<Project>
+  <!-- Independent release checkout. Do not import the Dev host overlay from the parent workspace. -->
+</Project>
